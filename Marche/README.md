@@ -31,6 +31,9 @@ composer install
 # Installer les dépendances JavaScript (Bootstrap inclus)
 npm install
 
+#Installer bootstrap
+npm install bootstrap
+
 # Copier le fichier d'environnement et générer la clé de l'application
 cp .env.example .env
 php artisan key:generate
